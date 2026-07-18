@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 860" role="img" aria-labelledby="title desc">
+  <title id="title">Ride-on floor scrubber cleaner</title>
+  <desc id="desc">A ride-on floor scrubber based on a commercial gray and blue machine, with front steering column, operator seat, scrub brush deck, wheels, and rear squeegee.</desc>
+  <defs>
+    <linearGradient id="blueShell" x1="440" x2="835" y1="175" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1f90ff"/>
+      <stop offset=".52" stop-color="#0762e7"/>
+      <stop offset="1" stop-color="#0445ad"/>
+    </linearGradient>
+    <linearGradient id="grayBody" x1="115" x2="800" y1="325" y2="705" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8a9292"/>
+      <stop offset=".5" stop-color="#686f6f"/>
+      <stop offset="1" stop-color="#4f5758"/>
+    </linearGradient>
+    <linearGradient id="darkPanel" x1="355" x2="620" y1="265" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22262b"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <linearGradient id="wheelSilver" x1="675" x2="790" y1="615" y2="740" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f4f6f7"/>
+      <stop offset=".55" stop-color="#aeb8bf"/>
+      <stop offset="1" stop-color="#67727a"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#102033" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="860" fill="#fff"/>
+  <ellipse cx="505" cy="760" rx="395" ry="42" fill="#dfe5e6"/>
+  <g filter="url(#shadow)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M133 545c0-47 38-85 85-85h405c93 0 169 76 169 169v42c0 35-28 63-63 63H204c-39 0-71-32-71-71V545Z" fill="url(#grayBody)" stroke="#323a3b" stroke-width="8"/>
+    <path d="M215 404h345c114 0 207 93 207 207v20H232c-64 0-116-52-116-116v-2c0-60 44-109 99-109Z" fill="#7c8585" stroke="#323a3b" stroke-width="8"/>
+    <path d="M496 315h315c28 0 51 23 51 51v145c0 54-44 98-98 98H407V431c0-64 39-116 89-116Z" fill="url(#blueShell)" stroke="#063883" stroke-width="8"/>
+    <path d="M513 196c54-33 127-50 219-50 48 0 88 7 121 20l23 51c7 16-5 33-22 33H505c-19 0-31-21-20-37 7-9 16-15 28-17Z" fill="#555e60" stroke="#20292b" stroke-width="8"/>
+    <path d="M586 163h136c55 0 103 9 144 27" stroke="#252d30" stroke-width="13"/>
+    <path d="M697 140h26c11 0 20 9 20 20v10h-66v-10c0-11 9-20 20-20Z" fill="#ffce28"/>
+    <path d="M494 259h185c29 0 52 23 52 52v114H434V321c0-34 27-62 60-62Z" fill="url(#darkPanel)" stroke="#10151a" stroke-width="8"/>
+    <path d="M458 408c19-24 51-36 98-36h105c22 0 39 17 39 39v24H441c1-10 7-19 17-27Z" fill="#15191d" stroke="#090c10" stroke-width="7"/>
+    <path d="M504 275h166v43H493v-32c0-6 5-11 11-11Z" fill="#242a30"/>
+    <path d="M486 335h190v38H486z" fill="#22282d"/>
+    <path d="M502 394h159v38H502z" fill="#22282d"/>
+    <circle cx="528" cy="294" r="7" fill="#bfc8cc"/>
+    <circle cx="608" cy="294" r="7" fill="#bfc8cc"/>
+    <circle cx="676" cy="294" r="7" fill="#bfc8cc"/>
+    <path d="M187 266c0-26 21-47 47-47h110l49 28-47 341H179l-22-282c-2-22 9-40 30-40Z" fill="#7f8889" stroke="#333b3c" stroke-width="8"/>
+    <path d="M211 290c25-13 61-18 109-13l30 18-31 267H215c-18-93-19-183-4-272Z" fill="#919999" opacity=".45"/>
+    <path d="M246 213c-12-28 10-61 48-71 43-12 93-3 145 25 20 11 19 40-3 49l-44 17c-56-26-105-33-146-20Z" fill="#12161a" stroke="#0b0d10" stroke-width="8"/>
+    <ellipse cx="321" cy="185" rx="104" ry="31" transform="rotate(12 321 185)" fill="none" stroke="#12161a" stroke-width="18"/>
+    <path d="M328 230v55" stroke="#12161a" stroke-width="15"/>
+    <path d="M337 229v55" stroke="#41494d" stroke-width="6"/>
+    <circle cx="230" cy="342" r="34" fill="#12161a"/>
+    <text x="206" y="349" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#f3f6f7">arunto</text>
+    <path d="M219 614h313l-30 68H157v-12c0-31 27-56 62-56Z" fill="#6f7777" stroke="#333b3c" stroke-width="8"/>
+    <path d="M273 552h194c54 0 104 31 128 79H260c-24 0-44-20-44-44v-12c0-13 26-23 57-23Z" fill="#899191" stroke="#333b3c" stroke-width="7"/>
+    <path d="M307 544h190" stroke="#cbd0d2" stroke-width="7"/>
+    <path d="M306 574h76m29 0h73m-173 28h74m26 0h72" stroke="#aeb5b7" stroke-width="5"/>
+    <rect x="413" y="470" width="151" height="102" rx="4" fill="#0c0f13" stroke="#262d32" stroke-width="7"/>
+    <rect x="432" y="529" width="39" height="34" rx="5" fill="#eef2f2"/>
+    <path d="M597 477h26v16h-26z" fill="#d51e25"/>
+    <path d="M644 478h57" stroke="#cbd3d5" stroke-width="8"/>
+    <path d="M785 512c-33 34-48 78-44 132" fill="none" stroke="#596162" stroke-width="21"/>
+    <path d="M803 414l-34 154" stroke="#6b7475" stroke-width="10"/>
+    <path d="M801 414h49" stroke="#6b7475" stroke-width="12"/>
+    <circle cx="820" cy="426" r="15" fill="#c7d0d3" stroke="#31393b" stroke-width="5"/>
+    <circle cx="739" cy="668" r="70" fill="#242a2e" stroke="#11161a" stroke-width="9"/>
+    <circle cx="739" cy="668" r="50" fill="url(#wheelSilver)" stroke="#7d8990" stroke-width="6"/>
+    <circle cx="739" cy="668" r="19" fill="#cdd5d9"/>
+    <circle cx="259" cy="716" r="58" fill="#22282d" stroke="#11161a" stroke-width="8"/>
+    <circle cx="259" cy="716" r="41" fill="#8f9ba3" stroke="#53606a" stroke-width="6"/>
+    <path d="M259 681v70M225 716h68M235 692l48 48M283 692l-48 48" stroke="#c8d1d6" stroke-width="5"/>
+    <circle cx="219" cy="624" r="27" fill="#11161a" stroke="#343c40" stroke-width="6"/>
+    <circle cx="219" cy="624" r="13" fill="#dce5e8"/>
+    <circle cx="316" cy="624" r="27" fill="#11161a" stroke="#343c40" stroke-width="6"/>
+    <circle cx="316" cy="624" r="13" fill="#dce5e8"/>
+    <path d="M459 690c44-41 100-61 167-61 35 0 64 8 88 25l-24 65H457c-12 0-17-18 2-29Z" fill="#0d1115" stroke="#10151a" stroke-width="8"/>
+    <ellipse cx="594" cy="716" rx="111" ry="46" fill="#11161a" stroke="#07090c" stroke-width="8"/>
+    <ellipse cx="594" cy="704" rx="85" ry="24" fill="#22282e"/>
+    <g stroke="#e1e7e9" stroke-width="6">
+      <path d="M500 736l-10 46"/>
+      <path d="M525 742l-4 48"/>
+      <path d="M552 746v50"/>
+      <path d="M580 748l4 51"/>
+      <path d="M609 748l9 49"/>
+      <path d="M637 746l15 47"/>
+      <path d="M663 741l24 40"/>
+    </g>
+    <path d="M711 694h196c29 0 52 23 52 52v9H727c-22 0-39-17-39-39 0-12 9-22 23-22Z" fill="#1b2025" stroke="#10151a" stroke-width="7"/>
+    <path d="M819 724h105" stroke="#b73042" stroke-width="16"/>
+    <path d="M868 694h36" stroke="#9ca8ae" stroke-width="13"/>
+    <circle cx="904" cy="694" r="14" fill="#151a1e"/>
+    <circle cx="936" cy="707" r="19" fill="#9da7ad" stroke="#353d42" stroke-width="5"/>
+    <path d="M231 676h73m90-48h137m233-66h50" stroke="#444d4e" stroke-width="7"/>
+    <path d="M465 318c16-62 47-101 93-117m248 82c28 32 39 75 34 129" stroke="#2fa0ff" stroke-width="18" opacity=".45"/>
+  </g>
+</svg>

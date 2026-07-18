@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Joe's Janitorial Supplies & Equipment | Grande Prairie, AB</title>
+<meta name="description" content="Grande Prairie's one-stop shop for janitorial supplies, equipment rentals, machinery repairs, and commercial cleaning services. No job is too big or too small.">
+<meta property="og:title" content="Little Joe's Janitorial Supplies & Equipment | Grande Prairie, AB">
+<meta property="og:description" content="Grande Prairie's one-stop shop for janitorial supplies, equipment rentals, machinery repairs, and commercial cleaning services.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://littlejoesjanitorialequipment.ca/assets/hero-mascot.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue-dark:#0d3f7a;
+    --blue:#1565c0;
+    --blue-mid:#1e88e5;
+    --blue-light:#5ea8ec;
+    --blue-pale:#eaf3fc;
+    --blue-text:#155ab0;
+    --ink:#1c2b3a;
+    --grey:#5b6b7a;
+    --white:#ffffff;
+    --cream:#f6f5f1;
+    --amber:#ffb703;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(13,63,122,0.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  /* scroll-behavior is set via JS (below): native smooth-scroll conflicts
+     with GSAP ScrollTrigger's scrub/pin tracking when both are active, so it
+     is only enabled as a fallback when GSAP isn't available. */
+  body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{font-family:'Poppins',sans-serif;line-height:1.2;}
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+  ul{list-style:none;}
+  .container{max-width:1180px;margin:0 auto;padding:0 24px;}
+  .eyebrow{
+    display:inline-block;
+    text-transform:uppercase;
+    letter-spacing:.14em;
+    font-size:.75rem;
+    font-weight:700;
+    color:var(--blue-text);
+    margin-bottom:10px;
+  }
+  section{padding:96px 0;position:relative;}
+  .section-head{max-width:640px;margin:0 0 48px;}
+  .section-head.center{margin:0 auto 52px;text-align:center;}
+  .section-head h2{font-size:clamp(1.8rem,3.2vw,2.6rem);color:var(--blue-dark);margin-bottom:14px;}
+  .section-head p{color:var(--grey);font-size:1.05rem;}
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0,0,0,0);white-space:nowrap;border:0;
+  }
+
+  /* ---------- focus visibility (keyboard a11y) ---------- */
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid #ffb703;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* ---------- skip link (keyboard a11y) ---------- */
+  .skip-link{
+    position:absolute;left:12px;top:-60px;z-index:300;
+    background:#fff;color:var(--blue-dark);padding:10px 18px;border-radius:8px;
+    font-weight:700;box-shadow:0 8px 20px rgba(13,63,122,.25);
+    transition:top .2s ease;
+  }
+  .skip-link:focus{top:12px;}
+
+  /* ---------- reveal animation (progressive enhancement, safe by default) ---------- */
+  .reveal{opacity:1;}
+  .reveal.pre{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease;}
+  .reveal.pre.in{opacity:1;transform:translateY(0);}
+  @media (prefers-reduced-motion:reduce){.reveal.pre{opacity:1 !important;transform:none !important;transition:none !important;}}
+  @media print{.reveal.pre{opacity:1 !important;transform:none !important;}}
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky;top:0;z-index:200;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:saturate(180%) blur(10px);
+    border-bottom:1px solid #e7edf3;
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:12px 24px;max-width:1180px;margin:0 auto;gap:12px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;min-width:0;}
+  .brand-mark{
+    width:48px;height:48px;border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, #fff, #eaf3fc 70%);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 14px rgba(13,63,122,.18), inset 0 0 0 2px #dcebfb;
+    flex-shrink:0;overflow:hidden;
+  }
+  .brand-mark img{width:100%;height:100%;object-fit:cover;transform:scale(1.5) translateY(6px);}
+  .brand-text{line-height:1.15;min-width:0;}
+  .brand-text strong{display:block;font-family:'Poppins',sans-serif;font-weight:800;font-size:1.05rem;color:var(--blue-dark);white-space:nowrap;}
+  .brand-text span{display:block;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--grey);white-space:nowrap;}
+  nav.links{display:flex;gap:30px;align-items:center;}
+  nav.links a{font-weight:600;font-size:.92rem;color:var(--ink);opacity:.85;transition:opacity .2s;position:relative;}
+  nav.links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--blue-mid);transform:scaleX(0);transition:transform .2s ease;}
+  nav.links a:hover{opacity:1;color:var(--blue-text);}
+  nav.links a:hover::after{transform:scaleX(1);}
+  .nav-cta{display:flex;align-items:center;gap:14px;flex-shrink:0;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:12px 24px;border-radius:999px;
+    font-weight:700;font-size:.92rem;border:2px solid transparent;
+    transition:transform .15s ease, box-shadow .2s ease, background .2s ease;
+    white-space:nowrap;cursor:pointer;
+  }
+  .btn:active{transform:scale(.96);}
+  .btn-primary{background:var(--blue-mid);color:#fff;box-shadow:0 8px 20px rgba(21,101,192,.35);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(21,101,192,.42);}
+  .btn-primary:active{transform:scale(.96);}
+  .btn-outline{border:2px solid var(--blue-text);color:var(--blue-text);}
+  .btn-outline:hover{background:var(--blue-pale);}
+  .btn-white{background:#fff;color:var(--blue-dark);}
+  .btn-white:hover{transform:translateY(-2px);}
+  .btn-ghost-light{border:2px solid rgba(255,255,255,.7);color:#fff;}
+  .btn-ghost-light:hover{background:rgba(255,255,255,.14);}
+  .btn-icon{
+    width:44px;height:44px;padding:0;border-radius:50%;flex-shrink:0;
+  }
+
+  .menu-toggle{
+    display:none;width:44px;height:44px;border-radius:12px;border:1px solid #e7edf3;
+    background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer;flex-shrink:0;
+  }
+  .menu-toggle span{display:block;width:20px;height:2px;background:var(--blue-dark);border-radius:2px;transition:transform .25s ease, opacity .25s ease;}
+  .menu-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .menu-toggle.open span:nth-child(2){opacity:0;}
+  .menu-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  .mobile-panel{
+    display:none;
+    position:fixed;top:0;left:0;right:0;bottom:0;
+    background:rgba(10,44,87,.4);
+    backdrop-filter:blur(2px);
+    z-index:150;
+  }
+  .mobile-panel.open{display:block;}
+  .mobile-panel .sheet{
+    background:#fff;padding:20px 24px 28px;border-radius:0 0 20px 20px;box-shadow:0 20px 40px rgba(13,63,122,.2);
+    display:flex;flex-direction:column;gap:2px;
+    margin-top:73px;
+  }
+  .mobile-panel .sheet a.mp-link{
+    padding:14px 6px;font-weight:700;color:var(--blue-dark);border-bottom:1px solid #eef1f5;font-size:1rem;
+  }
+  .mobile-panel .sheet .btn{margin-top:14px;}
+  .mobile-panel .sheet .btn+.btn{margin-top:10px;}
+
+  /* ---------- sticky mobile call bar ---------- */
+  .mobile-call-bar{
+    display:none;
+    position:fixed;left:0;right:0;bottom:0;z-index:180;
+    background:#fff;border-top:1px solid #e7edf3;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    box-shadow:0 -8px 24px rgba(13,63,122,.14);
+    gap:10px;
+  }
+  .mobile-call-bar .btn{flex:1;padding:13px 10px;font-size:.88rem;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:64px 0 110px;
+    background:
+      radial-gradient(circle at 88% 8%, rgba(94,168,236,.30), transparent 45%),
+      radial-gradient(circle at 8% 92%, rgba(255,183,3,.18), transparent 40%),
+      linear-gradient(135deg,var(--blue-dark) 0%, var(--blue) 55%, var(--blue-mid) 100%);
+    color:#fff;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;left:0;right:0;bottom:-2px;height:110px;
+    background:#fff;
+    border-radius:60% 40% 0 0/100% 100% 0 0;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;
+    position:relative;z-index:2;
+  }
+  .hero h1{
+    font-size:clamp(2.1rem,4.4vw,3.5rem);
+    font-weight:800;
+    margin-bottom:20px;
+  }
+  .hero h1 span{color:#bfe0ff;}
+  .hero p.lead{
+    font-size:1.14rem;color:#dbeaff;max-width:520px;margin-bottom:32px;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:36px;}
+  .hero-trust{display:flex;flex-wrap:wrap;gap:22px;}
+  .hero-trust div{display:flex;align-items:center;gap:9px;font-size:.88rem;color:#e6f0ff;font-weight:600;}
+  .hero-trust svg{width:18px;height:18px;flex-shrink:0;color:#8fe0b0;}
+  .hero-art{
+    position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;
+    min-height:380px;
+  }
+  .hero-glow{
+    position:absolute;width:380px;height:380px;border-radius:50%;
+    background:radial-gradient(circle, rgba(255,255,255,.30), rgba(255,255,255,0) 70%);
+    filter:blur(4px);
+    top:2%;left:50%;transform:translateX(-50%);
+  }
+  .hero-blob{
+    position:absolute;width:320px;height:320px;border-radius:44% 56% 62% 38%/46% 40% 60% 54%;
+    background:linear-gradient(160deg, rgba(255,255,255,.16), rgba(255,255,255,.03));
+    border:1px solid rgba(255,255,255,.18);
+    top:8%;left:50%;transform:translateX(-50%);
+  }
+  .hero-mascot{
+    position:relative;z-index:2;width:min(360px,82%);height:auto;
+    filter:drop-shadow(0 24px 22px rgba(4,20,42,.35));
+  }
+  .hero-tagline-tag{
+    position:relative;z-index:3;
+    margin-top:14px;
+    background:var(--amber);color:#3a2900;
+    font-family:'Poppins',sans-serif;font-weight:700;font-size:.88rem;
+    padding:11px 22px;border-radius:999px;box-shadow:0 10px 22px rgba(0,0,0,.25);
+    white-space:nowrap;
+    text-align:center;
+  }
+  .scroll-cue{
+    position:relative;z-index:2;display:flex;justify-content:center;margin-top:20px;
+    animation:bob 2.2s ease-in-out infinite;
+    opacity:.85;
+  }
+  .scroll-cue svg{width:22px;height:22px;color:#bfe0ff;}
+  @keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(7px);}}
+  @media (prefers-reduced-motion:reduce){.scroll-cue{animation:none;}}
+
+  /* ---------- LOGO STRIP / MARQUEE ---------- */
+  .strip{
+    background:var(--blue-pale);
+    padding:22px 0;
+    border-top:1px solid #dfeaf7;border-bottom:1px solid #dfeaf7;
+    overflow:hidden;
+  }
+  .strip .container{
+    display:flex;align-items:center;gap:28px;
+    font-size:.85rem;font-weight:700;color:var(--blue-dark);letter-spacing:.02em;
+  }
+  .strip span.lbl{opacity:.6;font-weight:500;color:var(--grey);flex-shrink:0;white-space:nowrap;}
+  .marquee-viewport{
+    overflow:hidden;flex:1;min-width:0;
+    mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  }
+  .marquee-track{display:flex;gap:14px;width:max-content;animation:marquee 24s linear infinite;}
+  .strip:hover .marquee-track{animation-play-state:paused;}
+  .strip span.tag{
+    background:#fff;padding:6px 14px;border-radius:999px;box-shadow:0 2px 8px rgba(13,63,122,.08);
+    white-space:nowrap;
+  }
+  @keyframes marquee{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @media (prefers-reduced-motion:reduce){
+    .marquee-track{animation:none;flex-wrap:wrap;width:auto;}
+    .marquee-viewport{mask-image:none;-webkit-mask-image:none;overflow:visible;}
+    .tag-dup{display:none;}
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center;}
+  .about-visual{
+    background:linear-gradient(160deg,var(--blue-pale),#fff);
+    border-radius:24px;
+    padding:36px;
+    box-shadow:var(--shadow);
+    position:relative;
+  }
+  .about-visual .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .stat{background:#fff;border-radius:16px;padding:22px 18px;box-shadow:0 6px 18px rgba(13,63,122,.08);text-align:center;transition:transform .25s ease;}
+  .stat:hover{transform:translateY(-4px);}
+  .stat strong{display:block;font-family:'Poppins',sans-serif;font-size:1.8rem;color:var(--blue-mid);}
+  .stat span{font-size:.78rem;color:var(--grey);font-weight:600;}
+  .about-copy p{color:var(--grey);margin-bottom:18px;font-size:1.03rem;}
+  .about-copy .signature{font-family:'Poppins',sans-serif;font-weight:700;color:var(--blue-dark);margin-top:22px;}
+
+  /* ---------- SERVICES ---------- */
+  .services{background:var(--cream);}
+  .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  .service-card{
+    background:#fff;border-radius:18px;padding:32px 26px;box-shadow:0 8px 24px rgba(13,63,122,.07);
+    transition:transform .25s ease, box-shadow .25s ease;
+    border:1px solid #eef1f5;
+  }
+  .service-card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(13,63,122,.14);}
+  .service-icon{
+    width:52px;height:52px;border-radius:14px;
+    background:linear-gradient(160deg,var(--blue-mid),var(--blue-dark));
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  }
+  .service-icon svg{width:26px;height:26px;color:#fff;}
+  .service-card h3{font-size:1.08rem;color:var(--blue-dark);margin-bottom:12px;}
+  .service-card ul li{
+    font-size:.92rem;color:var(--grey);padding:5px 0 5px 20px;position:relative;
+  }
+  .service-card ul li::before{
+    content:"";position:absolute;left:0;top:13px;width:8px;height:8px;border-radius:50%;
+    background:var(--blue-light);
+  }
+
+  /* ---------- RENTALS ---------- */
+  .rentals-top{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:50px;}
+  .flagship{
+    background:linear-gradient(160deg,#0d3f7a,#1565c0);
+    color:#fff;border-radius:20px;padding:28px;position:relative;overflow:hidden;
+  }
+  .flagship::before{
+    content:"";position:absolute;top:-30%;right:-20%;width:160px;height:160px;border-radius:50%;
+    background:radial-gradient(circle, rgba(255,255,255,.16), transparent 70%);
+  }
+  .flagship .fs-icon{
+    width:100%;height:150px;border-radius:14px;background:#fff;
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;position:relative;z-index:1;
+    overflow:hidden;box-shadow:0 6px 16px rgba(4,17,38,.25);
+  }
+  .flagship .fs-icon img{width:100%;height:100%;object-fit:contain;}
+  .flagship h3{font-size:1.15rem;margin-bottom:8px;position:relative;z-index:1;}
+  .flagship p{font-size:.9rem;color:#dbeaff;position:relative;z-index:1;}
+  .rental-list{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:14px;
+  }
+  .rental-chip{
+    display:flex;align-items:center;gap:12px;
+    background:#fff;border:1px solid #e7edf3;border-radius:14px;padding:14px 16px;
+    font-weight:600;font-size:.9rem;color:var(--ink);transition:border-color .2s ease, transform .2s ease;
+  }
+  .rental-chip:hover{border-color:var(--blue-light);transform:translateY(-2px);}
+  .rental-chip .dot{
+    width:10px;height:10px;border-radius:50%;background:var(--blue-mid);flex-shrink:0;
+  }
+
+  /* ---------- PROJECTS ---------- */
+  .projects{background:var(--blue-dark);color:#fff;position:relative;overflow:hidden;}
+  /* Applied only while the desktop pinned horizontal-scroll gallery is
+     active (see the matchMedia block in the script) — fills the viewport
+     so there's no gap below the pinned content while scrubbing sideways. */
+  .projects.projects-pinned{min-height:100vh;display:flex;flex-direction:column;justify-content:center;}
+  .projects::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 15% 20%, rgba(255,255,255,.06), transparent 40%), radial-gradient(circle at 90% 80%, rgba(94,168,236,.12), transparent 40%);
+  }
+  .projects .section-head h2, .projects .section-head p{color:#fff;}
+  .projects .section-head p{color:#c9dcf3;}
+  /* Native horizontally-scrollable row by default — works with no JS and on
+     mobile. On desktop (>=900px), the GSAP block below opts this out of
+     native scrolling and drives it with a pinned scroll-scrubbed transform
+     instead; see the matchMedia block in the script. */
+  .project-grid{
+    display:flex;gap:20px;position:relative;z-index:1;
+    overflow-x:auto;-webkit-overflow-scrolling:touch;
+    scroll-snap-type:x proximity;
+    padding:4px 4px 14px;
+    scrollbar-color:rgba(255,255,255,.35) transparent;
+  }
+  .project-grid::-webkit-scrollbar{height:6px;}
+  .project-grid::-webkit-scrollbar-thumb{background:rgba(255,255,255,.3);border-radius:99px;}
+  .project-card{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:18px;padding:26px;
+    backdrop-filter:blur(4px);
+    transition:transform .25s ease, background .25s ease;
+    flex:0 0 min(300px,78vw);
+    scroll-snap-align:start;
+  }
+  .project-card:hover{transform:translateY(-5px);background:rgba(255,255,255,.1);}
+  @media (min-width:900px){
+    .project-card{flex-basis:340px;}
+  }
+  .project-card .pc-icon{
+    width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.14);
+    display:flex;align-items:center;justify-content:center;margin-bottom:16px;
+  }
+  .project-card .pc-icon svg{width:24px;height:24px;color:#bfe0ff;}
+  .project-card h3{font-size:1.02rem;margin-bottom:8px;}
+  .project-card p{font-size:.87rem;color:#c9dcf3;}
+
+  /* ---------- WHY US ---------- */
+  .why{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+  .why-list{display:flex;flex-direction:column;gap:22px;}
+  .why-item{display:flex;gap:16px;}
+  .why-item .wi-icon{
+    width:44px;height:44px;border-radius:12px;background:var(--blue-pale);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .why-item .wi-icon svg{width:22px;height:22px;color:var(--blue-mid);}
+  .why-item h3{font-size:1.02rem;color:var(--blue-dark);margin-bottom:4px;}
+  .why-item p{font-size:.92rem;color:var(--grey);}
+  .why-quote{
+    background:linear-gradient(160deg,var(--blue-pale),#fff);
+    border-radius:22px;padding:44px;box-shadow:var(--shadow);position:relative;
+  }
+  .why-quote svg.quote-mark{width:38px;height:38px;color:var(--blue-light);margin-bottom:14px;}
+  .why-quote p{font-family:'Poppins',sans-serif;font-weight:600;font-size:1.4rem;color:var(--blue-dark);line-height:1.4;margin-bottom:18px;}
+  .why-quote .who{font-size:.85rem;color:var(--grey);font-weight:600;}
+
+  /* ---------- CTA BAND ---------- */
+  .cta-band{
+    background:linear-gradient(120deg,var(--blue-mid),var(--blue-dark));
+    color:#fff;text-align:center;border-radius:28px;
+    padding:64px 40px;margin:0 24px;
+    max-width:1132px;margin-left:auto;margin-right:auto;
+    position:relative;overflow:hidden;
+  }
+  .cta-band::before{
+    content:"";position:absolute;top:-40%;left:-10%;width:280px;height:280px;border-radius:50%;
+    background:radial-gradient(circle, rgba(255,255,255,.14), transparent 70%);
+  }
+  .cta-band h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:14px;position:relative;}
+  .cta-band p{color:#dbeaff;margin-bottom:32px;max-width:520px;margin-left:auto;margin-right:auto;position:relative;}
+  .cta-band .btns{display:flex;flex-direction:column;align-items:center;gap:12px;position:relative;}
+  .cta-band .alt-number{font-size:.86rem;color:#dbeaff;}
+  .cta-band .alt-number a{font-weight:700;color:#fff;text-decoration:underline;text-underline-offset:3px;}
+
+  /* ---------- CONTACT ---------- */
+  .contact{display:grid;grid-template-columns:1fr 1fr;gap:50px;}
+  .contact-info h2{color:var(--blue-dark);margin-bottom:16px;}
+  .contact-info p{color:var(--grey);margin-bottom:28px;}
+  .info-row{display:flex;gap:16px;margin-bottom:22px;align-items:flex-start;}
+  .info-row .ir-icon{
+    width:42px;height:42px;border-radius:12px;background:var(--blue-pale);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .info-row .ir-icon svg{width:20px;height:20px;color:var(--blue-mid);}
+  .info-row h3{font-size:.95rem;color:var(--blue-dark);margin-bottom:2px;font-family:'Inter',sans-serif;font-weight:700;}
+  .info-row a, .info-row span{font-size:.92rem;color:var(--grey);}
+  .info-row a:hover{color:var(--blue-text);}
+  .contact-form{
+    background:var(--cream);border-radius:22px;padding:38px;box-shadow:var(--shadow);
+  }
+  .contact-form h2{color:var(--blue-dark);margin-bottom:6px;font-size:1.3rem;}
+  .contact-form p.small{color:var(--grey);font-size:.88rem;margin-bottom:24px;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
+  .form-row.full{grid-template-columns:1fr;}
+  .field label{display:block;font-size:.82rem;font-weight:600;color:var(--blue-dark);margin-bottom:6px;}
+  input,select,textarea{
+    width:100%;padding:13px 14px;border-radius:10px;border:1px solid #d9e2eb;
+    font-family:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+  }
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--blue-light);outline-offset:1px;}
+  textarea{resize:vertical;min-height:100px;}
+  .contact-form button{width:100%;margin-top:6px;justify-content:center;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:#0a2c57;color:#c9dcf3;padding:56px 0 100px;}
+  .footer-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px;}
+  .footer-brand{display:flex;gap:12px;align-items:center;margin-bottom:14px;}
+  .footer-brand strong{font-family:'Poppins',sans-serif;color:#fff;font-size:1.05rem;}
+  footer p{font-size:.88rem;line-height:1.7;}
+  footer h3{color:#fff;font-family:'Poppins',sans-serif;font-size:.92rem;margin-bottom:16px;}
+  footer ul li{margin-bottom:10px;font-size:.88rem;}
+  footer ul li a:hover{color:#fff;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);padding-top:22px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+    font-size:.8rem;color:#8fa9c8;
+  }
+  @media (min-width:981px){
+    footer{padding-bottom:56px;}
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:980px){
+    nav.links{display:none;}
+    .nav-cta .btn-outline{display:none;}
+    .nav-cta .btn-primary.full-cta{display:none;}
+    .menu-toggle{display:flex;}
+    .mobile-call-bar{display:flex;}
+    .hero-inner{grid-template-columns:1fr;text-align:center;}
+    .hero p.lead{margin-left:auto;margin-right:auto;}
+    .hero-ctas,.hero-trust{justify-content:center;}
+    .hero-art{margin-top:10px;}
+    .about{grid-template-columns:1fr;}
+    .service-grid{grid-template-columns:repeat(2,1fr);}
+    .rentals-top{grid-template-columns:1fr;}
+    .rental-list{grid-template-columns:repeat(2,1fr);}
+    .why{grid-template-columns:1fr;}
+    .contact{grid-template-columns:1fr;}
+    .footer-top{grid-template-columns:1fr 1fr;}
+    body{padding-bottom:78px;}
+  }
+  @media (max-width:600px){
+    section{padding:68px 0;}
+    .brand-text span{display:none;}
+    .service-grid{grid-template-columns:1fr;}
+    .rental-list{grid-template-columns:1fr 1fr;}
+    .form-row{grid-template-columns:1fr;}
+    .footer-top{grid-template-columns:1fr;}
+    .cta-band{padding:48px 24px;}
+  }
+  @media (max-width:420px){
+    .brand-text strong{font-size:.92rem;}
+    .nav-cta .btn-primary{display:none;}
+    .nav{padding:10px 16px;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header>
+  <div class="nav">
+    <a href="#top" class="brand">
+      <div class="brand-mark">
+        <img src="assets/mascot-icon.webp" alt="Little Joe's mascot" width="160" height="160">
+      </div>
+      <div class="brand-text">
+        <strong>Little Joe's</strong>
+        <span>Janitorial Supplies &amp; Equipment</span>
+      </div>
+    </a>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#rentals">Rentals</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:7809787061" class="btn btn-outline">Call 780.978.7061</a>
+      <a href="#contact" class="btn btn-primary full-cta">Get a Quote</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobilePanel">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <div class="sheet">
+      <a class="mp-link" href="#about">About</a>
+      <a class="mp-link" href="#services">Services</a>
+      <a class="mp-link" href="#rentals">Rentals</a>
+      <a class="mp-link" href="#projects">Projects</a>
+      <a class="mp-link" href="#contact">Contact</a>
+      <a href="tel:7809787061" class="btn btn-primary">Call 780.978.7061</a>
+      <a href="#contact" class="btn btn-outline">Request a Quote</a>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-call-bar" role="navigation" aria-label="Quick contact">
+  <a href="tel:7809787061" class="btn btn-primary">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    Call Now
+  </a>
+  <a href="#contact" class="btn btn-outline">Get a Quote</a>
+</div>
+
+<main id="main">
+
+<section id="top" class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy reveal">
+      <span class="eyebrow" style="color:#bfe0ff;">Grande Prairie &amp; Area &middot; Locally Owned</span>
+      <h1>Cleaning supplies, equipment &amp; know-how for <span>every job in Grande Prairie.</span></h1>
+      <p class="lead">From industrial floor scrubbers to a single mop head, Little Joe's stocks it, rents it, repairs it, and knows how to use it. Residential, commercial, or industrial &mdash; we've got you covered.</p>
+      <div class="hero-ctas">
+        <a href="tel:7809787061" class="btn btn-white">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Call Now
+        </a>
+        <a href="#rentals" class="btn btn-ghost-light">Browse Rental Equipment</a>
+      </div>
+      <div class="hero-trust">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> Personally tested &amp; approved products</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> Sales, rentals, repairs &amp; transfers</div>
+      </div>
+    </div>
+    <div class="hero-art reveal">
+      <div class="hero-glow"></div>
+      <div class="hero-blob"></div>
+      <img class="hero-mascot" src="assets/hero-mascot.webp" alt="Little Joe's Janitorial mascot, giving a thumbs up with a mop over his shoulder" width="900" height="926">
+      <div class="hero-tagline-tag">"No job is too big or too small &mdash; we do it all!"</div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="container">
+    <span class="lbl">Trusted for:</span>
+    <div class="marquee-viewport">
+      <div class="marquee-track">
+        <span class="tag">Residential</span>
+        <span class="tag">Commercial</span>
+        <span class="tag">Industrial</span>
+        <span class="tag">Construction Clean</span>
+        <span class="tag">Equipment Rentals</span>
+        <span class="tag">Machinery Repairs</span>
+        <span class="tag tag-dup" aria-hidden="true">Residential</span>
+        <span class="tag tag-dup" aria-hidden="true">Commercial</span>
+        <span class="tag tag-dup" aria-hidden="true">Industrial</span>
+        <span class="tag tag-dup" aria-hidden="true">Construction Clean</span>
+        <span class="tag tag-dup" aria-hidden="true">Equipment Rentals</span>
+        <span class="tag tag-dup" aria-hidden="true">Machinery Repairs</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container about">
+    <div class="about-visual reveal">
+      <div class="stat-grid">
+        <div class="stat"><strong>11+</strong><span>Rental equipment categories</span></div>
+        <div class="stat"><strong>4</strong><span>Major brands serviced</span></div>
+        <div class="stat"><strong>3</strong><span>Service tiers &mdash; res. / comm. / industrial</span></div>
+        <div class="stat"><strong>100%</strong><span>Locally owned &amp; operated</span></div>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">About Little Joe's</span>
+      <h2>Cleaning products we'd stake our name on.</h2>
+      <p>Here at Little Joe's Janitorial Supplies &amp; Equipment, we're dedicated to providing top-of-the-line cleaning products that we've personally tested and approved. Every customer is thoroughly looked after and taken care of &mdash; that's a promise, not a slogan.</p>
+      <p>Beyond supplies, we offer a full rental fleet of cleaning machines and equipment, hands-on janitorial services, construction clean-up, and machinery repair for the brands crews rely on every day. Whatever the job calls for, we can outfit it, service it, or show up and do it ourselves.</p>
+      <p class="signature">&mdash; The Little Joe's Team, Grande Prairie, AB</p>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">What We Do</span>
+      <h2>One call covers the whole job site</h2>
+      <p>Supplies, cleaning crews, construction clean-up, and repairs &mdash; all under one roof.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service-card reveal gsap-stagger">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M9 8h1"/><path d="M9 12h1"/><path d="M9 16h1"/><path d="M14 8h1"/><path d="M14 12h1"/><path d="M14 16h1"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/></svg></div>
+        <h3>Janitorial Services</h3>
+        <ul>
+          <li>Residential (move in &amp; out)</li>
+          <li>Commercial cleaning</li>
+          <li>Industrial cleaning</li>
+        </ul>
+      </div>
+      <div class="service-card reveal gsap-stagger">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></div>
+        <h3>Construction Clean</h3>
+        <ul>
+          <li>Floor restoration</li>
+          <li>High elevation / lifts / genies / booms</li>
+          <li>Parkade cleaning</li>
+          <li>Yard maintenance</li>
+        </ul>
+      </div>
+      <div class="service-card reveal gsap-stagger">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>Machinery Repairs</h3>
+        <ul>
+          <li>Tennant</li>
+          <li>Nobles</li>
+          <li>Advance</li>
+          <li>Taski &amp; Clarke</li>
+        </ul>
+      </div>
+      <div class="service-card reveal gsap-stagger">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <h3>Machinery Transfers</h3>
+        <ul>
+          <li>Local equipment transfer</li>
+          <li>Long-distance janitorial equipment transfer</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rentals">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Rental Equipment</span>
+      <h2>Need it for a day, not forever? Rent it.</h2>
+      <p>Skip the capital expense &mdash; our fleet is maintained, tested, and ready to roll out on short notice.</p>
+    </div>
+    <div class="rentals-top">
+      <div class="flagship reveal gsap-stagger">
+        <div class="fs-icon"><img src="assets/walk-behind-floor-cleaner.svg" alt="Walk-behind floor auto scrubber" width="900" height="700" loading="lazy"></div>
+        <h3>Walk-Behind Floor Scrubber</h3>
+        <p>Compact, maneuverable power for daily commercial floor care.</p>
+      </div>
+      <div class="flagship reveal gsap-stagger">
+        <div class="fs-icon"><img src="assets/ride-on-floor-cleaner.svg" alt="Ride-on floor scrubber" width="1000" height="860" loading="lazy"></div>
+        <h3>Ride-On Floor Scrubber</h3>
+        <p>Cover big square footage fast &mdash; ideal for warehouses and industrial floors.</p>
+      </div>
+      <div class="flagship reveal gsap-stagger">
+        <div class="fs-icon"><img src="assets/steam-wand-carpet-cleaner.svg" alt="Steam wand carpet cleaner extractor" width="1100" height="850" loading="lazy"></div>
+        <h3>Carpet Cleaning Steam Machine</h3>
+        <p>Deep steam extraction that lifts stains and odours out for good.</p>
+      </div>
+    </div>
+    <div class="rental-list">
+      <div class="rental-chip reveal"><span class="dot"></span>Auto Scrubbers</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Carpet Extractors</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Stripping Machines</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Electric Buffers</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Wet &amp; Dry Vacuums</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Solution Spreaders</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Fans (Air Movers)</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Lawn Mowers</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Snow Blowers</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Orbiters</div>
+      <div class="rental-chip reveal"><span class="dot"></span>Trailers</div>
+      <div class="rental-chip reveal" style="background:var(--blue-pale);border-color:transparent;"><a href="#contact" style="color:var(--blue-dark);">+ Ask about availability &rarr;</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="color:#bfe0ff;">Work We Handle</span>
+      <h2>From epoxy floors to high-elevation ceilings</h2>
+      <p>A sample of the surfaces and spaces our crews and equipment tackle every week.</p>
+    </div>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></div>
+        <h3>Epoxy Floor Restoration</h3>
+        <p>Grind, seal, and shine industrial and commercial epoxy floors back to spec.</p>
+      </div>
+      <div class="project-card">
+        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></div>
+        <h3>High Elevation Walls &amp; Ceilings</h3>
+        <p>Lifts, genies, and booms handle the reach &mdash; our crews handle the finish.</p>
+      </div>
+      <div class="project-card">
+        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
+        <h3>Tile Floor Detailing</h3>
+        <p>Grout and tile brought back to a like-new finish, floor by floor.</p>
+      </div>
+      <div class="project-card">
+        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="14" x2="21" y2="14"/></svg></div>
+        <h3>Bay Door Cleaning</h3>
+        <p>Warehouse and shop bay doors, degreased and detailed inside and out.</p>
+      </div>
+      <div class="project-card">
+        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg></div>
+        <h3>Parkade &amp; Structure Cleaning</h3>
+        <p>Full parkade washdowns and yard maintenance for commercial properties.</p>
+      </div>
+      <div class="project-card">
+        <div class="pc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 16-4 4-4-4"/><path d="M17 20V4"/><path d="m3 8 4-4 4 4"/><path d="M7 4v16"/></svg></div>
+        <h3>Local &amp; Long-Distance Equipment Moves</h3>
+        <p>Machinery transferred safely between sites, near or far.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="container why">
+    <div class="why-list">
+      <span class="eyebrow">Why Grande Prairie Chooses Us</span>
+      <h2 style="color:var(--blue-dark);margin-bottom:8px;">Everything a job needs, from one local team</h2>
+      <div class="why-item reveal gsap-stagger">
+        <div class="wi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <div><h3>Products we actually stand behind</h3><p>Every item on our shelves has been personally tested and approved before it reaches you.</p></div>
+      </div>
+      <div class="why-item reveal gsap-stagger">
+        <div class="wi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <div><h3>Buy, rent, repair, or hire the crew</h3><p>Supplies, equipment rentals, machinery repairs, and full-service cleaning &mdash; no need to juggle vendors.</p></div>
+      </div>
+      <div class="why-item reveal gsap-stagger">
+        <div class="wi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <div><h3>Residential to industrial</h3><p>Same care and attention whether it's a move-out clean or a warehouse floor.</p></div>
+      </div>
+      <div class="why-item reveal gsap-stagger">
+        <div class="wi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <div><h3>Grande Prairie, through and through</h3><p>Locally owned and operated, with equipment transfers reaching well beyond the city.</p></div>
+      </div>
+    </div>
+    <div class="why-quote reveal">
+      <svg class="quote-mark" viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 7C6 7 4 9.5 4 13c0 3 2 5 4.5 5S13 16 13 13c0-2.5-1.5-4.5-3.5-4.5.2-2 2-3.5 4.5-3.5V3C10 3 9.5 5.5 9.5 7zm10 0c-3.5 0-5.5 2.5-5.5 6 0 3 2 5 4.5 5s4.5-2 4.5-5c0-2.5-1.5-4.5-3.5-4.5.2-2 2-3.5 4.5-3.5V3c-4 0-4.5 2.5-4.5 4z"/></svg>
+      <p>"No job is too big or too small &mdash; we do it all."</p>
+      <div class="who">The promise behind every call to Little Joe's</div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="cta-band reveal">
+    <h2>Ready to get the job done right?</h2>
+    <p>Call, email, or send a message below &mdash; we'll figure out exactly what your job needs.</p>
+    <div class="btns">
+      <a href="tel:7809787061" class="btn btn-white">Call 780.978.7061</a>
+      <span class="alt-number">or reach the second line at <a href="tel:7809787063">780.978.7063</a></span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container contact">
+    <div class="contact-info reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Let's talk about your job</h2>
+      <p>Reach out by phone, email, or the form &mdash; whichever's easiest. We'll get back to you fast.</p>
+
+      <div class="info-row">
+        <div class="ir-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><h3>Phone</h3><a href="tel:7809787061">780.978.7061</a> &nbsp;/&nbsp; <a href="tel:7809787063">780.978.7063</a></div>
+      </div>
+      <div class="info-row">
+        <div class="ir-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg></div>
+        <div><h3>Email</h3><a href="mailto:littlejoesupplies@gmail.com">littlejoesupplies@gmail.com</a></div>
+      </div>
+      <div class="info-row">
+        <div class="ir-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h3>Mailing Address</h3><span>P.O. Box 701, Grande Prairie, AB&nbsp;T8V&nbsp;3R5</span></div>
+      </div>
+      <div class="info-row">
+        <div class="ir-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <div><h3>Serving</h3><span>Grande Prairie &amp; surrounding area &mdash; long-distance equipment transfers available</span></div>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" onsubmit="event.preventDefault(); this.querySelector('.form-success').style.display='block'; this.querySelector('.form-fields').style.display='none';">
+      <h2>Request a Quote</h2>
+      <p class="small">Tell us about the job and we'll follow up by phone or email. Fields marked * are required.</p>
+      <div class="form-fields">
+        <div class="form-row">
+          <div class="field">
+            <label for="f-name">Full name *</label>
+            <input id="f-name" type="text" placeholder="Jane Smith" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone number *</label>
+            <input id="f-phone" type="tel" placeholder="780.555.0123" autocomplete="tel" required>
+          </div>
+        </div>
+        <div class="form-row full">
+          <div class="field">
+            <label for="f-email">Email address *</label>
+            <input id="f-email" type="email" placeholder="jane@example.com" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="form-row full">
+          <div class="field">
+            <label for="f-need">What do you need? *</label>
+            <select id="f-need" required>
+              <option value="" disabled selected>Choose one&hellip;</option>
+              <option>Janitorial Supplies</option>
+              <option>Equipment Rental</option>
+              <option>Janitorial Services (Res/Comm/Industrial)</option>
+              <option>Construction Clean</option>
+              <option>Machinery Repair</option>
+              <option>Machinery Transfer</option>
+              <option>Something else</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row full">
+          <div class="field">
+            <label for="f-details">Job details</label>
+            <textarea id="f-details" placeholder="A few details about the job..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Request</button>
+      </div>
+      <div class="form-success" style="display:none;text-align:center;padding:20px 0;">
+        <h3 style="color:var(--blue-dark);margin-bottom:8px;">Thanks &mdash; message ready!</h3>
+        <p class="small">For now, please call 780.978.7061 or email littlejoesupplies@gmail.com to reach us directly &mdash; this form is a preview only.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container footer-top">
+    <div>
+      <div class="footer-brand">
+        <div class="brand-mark" style="width:42px;height:42px;">
+          <img src="assets/mascot-icon.webp" alt="Little Joe's mascot" width="160" height="160" loading="lazy">
+        </div>
+        <strong>Little Joe's Janitorial Supplies &amp; Equipment</strong>
+      </div>
+      <p>Grande Prairie's local source for cleaning supplies, equipment rentals, machinery repairs, and janitorial services. No job is too big or too small &mdash; we do it all.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#rentals">Rental Equipment</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li>780.978.7061 / 780.978.7063</li>
+        <li>littlejoesupplies@gmail.com</li>
+        <li>P.O. Box 701, Grande Prairie, AB T8V 3R5</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; 2026 Little Joe's Janitorial Supplies &amp; Equipment. All rights reserved.</span>
+    <span>littlejoesjanitorialequipment.ca</span>
+  </div>
+</footer>
+
+<!-- GSAP core + ScrollTrigger — must load before the inline script below so
+     the availability check (window.gsap / window.ScrollTrigger) is accurate -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+<script>
+  // mobile nav toggle
+  var toggle = document.getElementById('menuToggle');
+  var panel = document.getElementById('mobilePanel');
+  toggle.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  panel.addEventListener('click', function(e){
+    if(e.target === panel || e.target.tagName === 'A'){
+      panel.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      document.body.style.overflow = '';
+    }
+  });
+
+  // scroll reveal — genuinely optional enhancement.
+  // Markup ships with NO hidden state at all (just class="reveal", opacity:1).
+  // Only this script — if it runs — opts elements into a hidden "pre" state,
+  // and only for elements that are currently off-screen. That means a user
+  // with JS disabled, a script error earlier on the page, or a crawler/social
+  // preview bot that never executes JS will always see full content; nothing
+  // can end up permanently invisible outside of this block's own doing.
+  //
+  // .gsap-stagger elements are handled by the GSAP block below instead —
+  // but only when GSAP actually loaded and motion isn't reduced. If GSAP is
+  // blocked/unavailable, this script still picks them up via the plain
+  // '.reveal' selector so they're never left in a stuck hidden state.
+  (function(){
+    if(!('IntersectionObserver' in window)) return; // no-op: everything stays visible
+
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var gsapWillHandleStagger = !reduceMotion && !!(window.gsap && window.ScrollTrigger);
+    var els = document.querySelectorAll(gsapWillHandleStagger ? '.reveal:not(.gsap-stagger)' : '.reveal');
+    function isInViewport(el){
+      var r = el.getBoundingClientRect();
+      return r.top < window.innerHeight * 0.95;
+    }
+
+    var toObserve = [];
+    els.forEach(function(el){
+      if(!isInViewport(el)){
+        el.classList.add('pre');
+        toObserve.push(el);
+      }
+    });
+
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.1});
+    toObserve.forEach(function(el){ io.observe(el); });
+
+    // safety net: whatever hasn't revealed itself within 2.5s, reveal anyway.
+    setTimeout(function(){
+      toObserve.forEach(function(el){ el.classList.add('in'); });
+    }, 2500);
+  })();
+
+  // ---------- GSAP-powered motion (progressive enhancement) ----------
+  // Everything in here is skipped entirely if GSAP failed to load or the
+  // user has prefers-reduced-motion set. The page is fully usable and
+  // fully visible without any of this running.
+  (function(){
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduceMotion || !window.gsap || !window.ScrollTrigger) return;
+
+    gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
+
+    // ---- smooth anchor-link scrolling ----
+    // GSAP-managed instead of CSS scroll-behavior:smooth so it stays in sync
+    // with ScrollTrigger (native smooth-scroll fights ScrollTrigger's
+    // per-frame position tracking — see the CSS comment where it was removed).
+    var headerEl = document.querySelector('header');
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){
+      a.addEventListener('click', function(e){
+        var id = a.getAttribute('href');
+        if(!id || id.length < 2) return;
+        var target = document.querySelector(id);
+        if(!target) return;
+        e.preventDefault();
+        var headerH = headerEl ? headerEl.offsetHeight : 0;
+        gsap.to(window, { duration: 0.9, ease: 'power2.inOut', scrollTo: { y: target, offsetY: headerH } });
+      });
+    });
+
+    // ---- hero parallax ----
+    var heroSection = document.querySelector('.hero');
+    if(heroSection){
+      gsap.to('.hero-glow', {
+        yPercent: 30, ease: 'none',
+        scrollTrigger: { trigger: heroSection, start: 'top top', end: 'bottom top', scrub: true }
+      });
+      gsap.to('.hero-blob', {
+        yPercent: 16, ease: 'none',
+        scrollTrigger: { trigger: heroSection, start: 'top top', end: 'bottom top', scrub: true }
+      });
+      gsap.to('.hero-mascot', {
+        yPercent: -12, ease: 'none',
+        scrollTrigger: { trigger: heroSection, start: 'top top', end: 'bottom top', scrub: true }
+      });
+    }
+
+    // ---- count-up stats ----
+    var statEls = document.querySelectorAll('.stat strong');
+    statEls.forEach(function(el){
+      var match = el.textContent.trim().match(/^(\d+)(.*)$/);
+      if(!match) return;
+      var target = parseInt(match[1], 10);
+      var suffix = match[2];
+      el.textContent = '0' + suffix;
+      var counter = { val: 0 };
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 90%',
+        once: true,
+        onEnter: function(){
+          gsap.to(counter, {
+            val: target, duration: 1.4, ease: 'power2.out',
+            onUpdate: function(){ el.textContent = Math.round(counter.val) + suffix; }
+          });
+        }
+      });
+    });
+
+    // ---- staggered group reveals for card grids ----
+    gsap.set('.gsap-stagger', { opacity: 0, y: 26 });
+    ScrollTrigger.batch('.gsap-stagger', {
+      start: 'top 88%',
+      once: true,
+      onEnter: function(batch){
+        gsap.to(batch, { opacity: 1, y: 0, stagger: 0.12, duration: 0.75, ease: 'power3.out' });
+      }
+    });
+
+    // ---- pinned horizontal-scroll Projects gallery (desktop only) ----
+    // CSS default is a native overflow-x:auto scroll-snap row (works with no
+    // JS and on mobile). Here we opt the track OUT of native scrolling and
+    // drive it with a pinned, scroll-scrubbed transform instead — the two
+    // mechanisms must never run at the same time on the same element.
+    var mm = gsap.matchMedia();
+    mm.add('(min-width: 900px)', function(){
+      var track = document.querySelector('.project-grid');
+      var section = document.getElementById('projects');
+      if(!track || !section) return;
+
+      track.scrollLeft = 0;
+      var prevOverflow = track.style.overflowX;
+      var prevSnap = track.style.scrollSnapType;
+      track.style.overflowX = 'visible';
+      track.style.scrollSnapType = 'none';
+      section.classList.add('projects-pinned');
+
+      var scrollDistance = track.scrollWidth - section.clientWidth;
+      if(scrollDistance <= 0){
+        track.style.overflowX = prevOverflow;
+        track.style.scrollSnapType = prevSnap;
+        section.classList.remove('projects-pinned');
+        return;
+      }
+
+      var tween = gsap.to(track, {
+        x: -scrollDistance, ease: 'none',
+        scrollTrigger: {
+          trigger: section,
+          start: 'top top',
+          end: '+=' + scrollDistance,
+          scrub: 1,
+          pin: true,
+          invalidateOnRefresh: true
+        }
+      });
+
+      return function(){
+        tween.scrollTrigger && tween.scrollTrigger.kill();
+        tween.kill();
+        gsap.set(track, { x: 0 });
+        track.style.overflowX = prevOverflow;
+        track.style.scrollSnapType = prevSnap;
+        section.classList.remove('projects-pinned');
+      };
+    });
+  })();
+</script>
+
+</body>
+</html>
